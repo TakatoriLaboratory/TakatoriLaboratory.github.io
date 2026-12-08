@@ -11,8 +11,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 
 
-<title>ホームページ 鷹取研究室 | 南山大学　理工学部・電子情報工学科 / 大学院　理工学研究科・電子情報工学専攻</title>
 
+<title>index.knit</title>
 
 <script src="index_files/header-attrs-2.25/header-attrs.js"></script>
 <link href="index_files/highlightjs-9.12.0/default.css" rel="stylesheet" />
@@ -787,6 +787,27 @@ grid-template-columns: 1fr;
 font-size: 27px;
 }
 }
+
+/* COUNTDOWN */
+.countdown-section { width:90%; max-width:1050px; margin:30px auto 0; }
+.countdown-section h2 { color:#16324f; font-size:24px; margin:4px 0 18px; }
+.countdown-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.countdown-event { background:#fff; border:1px solid #dbe5ef; border-top:4px solid #0066c7; padding:22px; text-align:center; }
+.countdown-event h3 { font-size:18px; color:#00366f; margin:0 0 6px; }
+.countdown-date { font-size:13px; color:#475569; }
+.countdown-number { font-size:clamp(36px,5vw,64px); font-weight:700; color:#0055b3; line-height:1.2; font-variant-numeric:tabular-nums; }
+.countdown-status { margin-top:12px; color:#16324f; font-size:15px; }
+.countdown-note { font-size:11px; color:#64748b; margin:10px 0 0; text-align:right; }
+@media(max-width:768px) {
+ .countdown-section { width:92%; margin-top:24px; }
+ .countdown-grid { gap:10px; }
+ .countdown-event { padding:14px 7px; }
+ .countdown-event h3 { font-size:14px; }
+ .countdown-date { font-size:11px; }
+ .countdown-status { font-size:12px; }
+}
+@media(max-width:340px) { .countdown-grid { grid-template-columns:1fr; } }
+
 </style>
 <header>
 <div class="header-inner">
@@ -906,6 +927,65 @@ updateSlider();
 
 updateSlider();
 setInterval(nextImage, 10000);
+</script>
+<section class="countdown-section" aria-labelledby="countdown-heading">
+<div class="section-label">
+COUNTDOWN
+</div>
+<h2 id="countdown-heading">
+試験・発表までのカウントダウン
+</h2>
+<div class="countdown-grid">
+<div class="countdown-event" data-start="2027-01-19"
+data-end="2027-01-20">
+<h3>
+第一級陸上無線技術士試験
+</h3>
+<div class="countdown-date">
+2027.01.19（火）– 01.20（水）
+</div>
+<div class="countdown-status">
+あと <span class="countdown-number">—</span> 日
+</div>
+</div>
+<div class="countdown-event" data-start="2027-01-23"
+data-end="2027-01-23">
+<h3>
+卒業論文発表
+</h3>
+<div class="countdown-date">
+2027.01.23（土）
+</div>
+<div class="countdown-status">
+あと <span class="countdown-number">—</span> 日
+</div>
+</div>
+</div>
+<p class="countdown-note">
+日本時間（JST）基準
+</p>
+</section>
+<script>
+(function () {
+  var day = 86400000;
+  function updateCountdown() {
+    var today = Math.floor((Date.now() + 9 * 3600000) / day);
+    document.querySelectorAll('.countdown-event').forEach(function (event) {
+      var start = Date.parse(event.dataset.start + 'T00:00:00Z') / day;
+      var end = Date.parse(event.dataset.end + 'T00:00:00Z') / day;
+      var status = event.querySelector('.countdown-status');
+      if (today < start) {
+        status.innerHTML = 'あと <span class="countdown-number">' + (start - today) + '</span> 日';
+      } else if (today <= end) {
+        status.textContent = start === end ? '本日発表！' : '試験 ' + (today - start + 1) + ' 日目';
+      } else {
+        status.textContent = '終了しました';
+      }
+    });
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+})();
 </script>
 <div class="container">
 <div class="card">
