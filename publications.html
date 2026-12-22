@@ -12,7 +12,7 @@
 
 
 
-<title>研究業績 | 南山大学 鷹取研究室</title>
+<title>publications.knit</title>
 
 <script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
 // be compatible with the behavior of Pandoc < 2.8).
@@ -338,6 +338,45 @@ color: #94a3b8;
 font-size: 13px;
 }
 
+.publication-content .paper-link {
+color: #0066c7;
+text-decoration: none;
+transition: color .2s ease;
+}
+.publication-content .paper-link:hover {
+color: #00a9e8;
+text-decoration: underline;
+}
+.publication-content .paper-list {
+margin: 8px 0 0;
+padding-left: 20px;
+}
+.publication-content .paper-list li {
+margin-bottom: 12px;
+}
+.publication-content .paper-list li:last-child {
+margin-bottom: 0;
+}
+
+.download-ranking {
+margin-top: 10px;
+padding: 10px 15px;
+background: #f0f7ff;
+border-left: 3px solid #0066c7;
+color: #00366f;
+font-size: 13px;
+font-weight: 600;
+line-height: 1.8;
+}
+.download-ranking a {
+color: #0066c7;
+text-decoration: none;
+}
+.download-ranking a:hover {
+color: #00a9e8;
+text-decoration: underline;
+}
+
 .award-item {
 display: grid;
 grid-template-columns: 115px 1fr;
@@ -536,6 +575,10 @@ RESEARCH ACHIEVEMENTS
 </p>
 </div>
 <div class="container">
+<!-- ==============================
+   INTERNATIONAL CONFERENCE
+   国際会議発表
+============================== -->
 <div class="publication-card">
 <div class="card-label">
 INTERNATIONAL CONFERENCE
@@ -549,19 +592,28 @@ INTERNATIONAL CONFERENCE
 </div>
 <div class="publication-content">
 <p><strong>VTC2026 - Fall Boston - IEEE</strong></p>
+<ul class="paper-list">
 <li>
-A. Otake and Y. Takatori, “Adaptive Band-Limiting Filter Control for
-DFTs-OFDM Radar Using Zadoff-Chu Sequences” <i>Proc. IEEE
-VTC2026-Fall</i>, Boston, MA, USA, September 2026
+A. Otake and Y. Takatori, et al.,
+“<a class="paper-link" href="https://ieeexplore.ieee.org/document/11758341" target="_blank" rel="noopener noreferrer">Adaptive
+Band-Limiting Filter Control for DFTs-OFDM Radar Using Zadoff-Chu
+Sequences</a>,” <i>Proc. IEEE VTC2026-Fall</i>, Boston, MA, USA,
+September 2026.
 </li>
 <li>
-S. Matsunami and Y. Takatori, “Narrowband Interference Suppression
-Method Using MultiAntenna in CS Radar” <i>Proc. IEEE VTC2026-Fall</i>,
-Boston, MA, USA, September 2026
+S. Matsunami and Y. Takatori, et al.,
+“<a class="paper-link" href="https://ieeexplore.ieee.org/document/11758383" target="_blank" rel="noopener noreferrer">Narrowband
+Interference Suppression Method Using MultiAntenna in CS Radar</a>,”
+<i>Proc. IEEE VTC2026-Fall</i>, Boston, MA, USA, September 2026.
 </li>
+</ul>
 </div>
 </div>
 </div>
+<!-- ==============================
+   DOMESTIC CONFERENCE
+   国内学会発表
+============================== -->
 <div class="publication-card">
 <div class="card-label">
 DOMESTIC CONFERENCE
@@ -575,6 +627,18 @@ DOMESTIC CONFERENCE
 </div>
 <div class="publication-content">
 <p><strong>電子情報通信学会 総合大会</strong></p>
+<ul class="paper-list">
+<li>
+大竹亜依，鷹取泰司，他，
+“<a class="paper-link" href="https://pub.confit.atlas.jp/ja/event/general2026/presentation/B-17-14" target="_blank" rel="noopener noreferrer">ZC系列を用いたDFTs-OFDMレーダにおける非線形歪みの影響</a>，”
+2026信学総大，no.B-17-14，pp.479，March 2026．
+</li>
+<li>
+松波 翔也，小畠 慎二郎，鷹取泰司，他，
+“<a class="paper-link" href="https://pub.confit.atlas.jp/ja/event/general2026/presentation/B-2-04" target="_blank" rel="noopener noreferrer">CSレーダにおけるマルチアンテナを用いた狭帯域干渉抑圧法</a>，”
+2026信学総大，no.B-2-04，pp.151，March 2026．
+</li>
+</ul>
 </div>
 </div>
 <div class="publication-item">
@@ -586,6 +650,10 @@ DOMESTIC CONFERENCE
 </div>
 </div>
 </div>
+<!-- ==============================
+   EXTERNAL PRESENTATION
+   外部発表
+============================== -->
 <div class="publication-card">
 <div class="card-label">
 EXTERNAL PRESENTATION
@@ -593,12 +661,35 @@ EXTERNAL PRESENTATION
 <h2>
 外部発表
 </h2>
+<!-- 電子情報通信学会論文誌B -->
 <div class="publication-item">
 <div class="year">
 2026
 </div>
 <div class="publication-content">
-<strong>Beyond 5G White Paper</strong>
+<p><strong>電子情報通信学会論文誌B</strong></p>
+<ul class="paper-list">
+<li>
+<p>鷹取泰司，他，
+“自営無線システムにおける無線通信と無線センシングの融合技術，”
+電子情報通信学会論文誌B， Vol.J109-B，No.11，pp.680-689，Nov. 2026.</p>
+<div class="download-ranking">
+<p>電子情報通信学会 和論文誌B 月間ダウンロード第1位（2026年11月）<br>
+<a href="https://www.ieice.org/jpn_r/ranking/transactions/monthly/202611_b.html" target="_blank" rel="noopener noreferrer">月間ダウンロードランキングを見る
+→</a></p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<!-- Beyond 5G White Paper -->
+<div class="publication-item">
+<div class="year">
+2026
+</div>
+<div class="publication-content">
+<p><strong>Beyond 5G White Paper</strong></p>
+<ul class="paper-list">
 <li>
 XG Mobile Promotion Forum (XGMF), <i>Beyond 5G White Paper: 6G Radio
 Technology Project “Sensing Technologies,”</i> Ver. 1.0, May 2025. <!--
@@ -606,9 +697,14 @@ Technology Project “Sensing Technologies,”</i> Ver. 1.0, May 2025. <!--
 target="_blank" rel="noopener noreferrer">[PDF]</a>
 -->
 </li>
+</ul>
 </div>
 </div>
 </div>
+<!-- ==============================
+   AWARDS
+   受賞
+============================== -->
 <div class="publication-card">
 <div class="card-label">
 AWARDS
